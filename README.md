@@ -1,6 +1,6 @@
 # Hi, I'm Akanksha! 👋
 
-###Electrical Engineering Undergraduate | Minor in Computer Science
+Electrical Engineering Undergraduate | Minor in Computer Science
 
 I'm an Electrical Engineering student interested in Digital Design, Semiconductor Technologies, Hardware Engineering and Embedded Systems.
 
