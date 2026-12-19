@@ -40,4 +40,4 @@ I'm currently building my technical foundation in hardware design and programmin
 
 ## 🤝 Connect With Me
 
-LinkedIn: Add your LinkedIn profile URL here.
+LinkedIn: https://www.linkedin.com/in/akanksha-b54854405 
